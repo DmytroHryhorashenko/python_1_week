@@ -166,3 +166,6 @@ data.update(info)
 
 print(data)
 print("Age:", age)
+
+x = 5
+print(x)
